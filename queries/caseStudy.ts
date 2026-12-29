@@ -17,7 +17,7 @@ export const CASE_STUDIES_QUERY = /* groq */ `
 
 /** Full case-study payload. Parameter: $slug. */
 export const CASE_STUDY_BY_SLUG_QUERY = /* groq */ `
-*[_type == "caseStudy" && status == "published" && slug.current == $slug][0]{
+*[_type == "caseStudy" && status == "published" && cardOnly != true && slug.current == $slug][0]{
   _id,
   "slug": slug.current,
   title ${LOCALIZED_STRING},

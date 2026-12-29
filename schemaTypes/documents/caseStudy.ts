@@ -212,6 +212,15 @@ export const caseStudy = defineType({
       group: 'settings',
       initialValue: false,
     }),
+    defineField({
+      name: 'cardOnly',
+      title: 'Тільки картка в портфоліо (без сторінки)',
+      description:
+        'Для старих, малих або вимкнених проєктів: у списку /portfolio видно картку з обкладинкою і рядком опису, окремої сторінки кейсу немає. Рядок опису береться з поля «Рядок метрик».',
+      type: 'boolean',
+      group: 'settings',
+      initialValue: false,
+    }),
   ],
   validation: (rule) =>
     rule.custom((doc) => {
